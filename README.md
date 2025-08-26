@@ -1,0 +1,1 @@
+# AI Interview Simulator\n\nMVP with voice input, evaluation, and demo mode. Domains: Data Science, Software Developer, Business Analyst.\n\n- Full interview: 6–8 questions\n- Demo: 2 questions (SQL + ML approach)\n\n
